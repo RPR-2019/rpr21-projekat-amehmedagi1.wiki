@@ -10,3 +10,17 @@
 10. Da li želite da su vidljive sve ponude/sve potražnje na profilu nekog korisnika, kako trenutne, tako i one završene, ili želite da to korisnik bira (public ili private sadržaj)
 11. Koje informacije želite da su javno vidljive kod svakog korisnika?
 12. Da li imate neke dodatne zahtjeve?
+
+### Odgovori:
+1. Da.
+2. Da.
+3. Nije potreban.
+4. Da, dovoljna su ta 2 filtera.
+5. Da.
+6. Ime, prezime, email, struku, nivo obrazovanja, broj godina iskustva, username i password.
+7. Da.
+8. Da.
+9. Ne, dovoljni su komentari na postove.
+10. Neka korisnik bira.
+11. Ime, prezime, username, godine iskustva i struka.
+12. Pocetna stranica treba sadrzavati log in ekran sa 2 input polja za unos usernamea i passworda.
